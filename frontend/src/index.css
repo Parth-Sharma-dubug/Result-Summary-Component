@@ -1,0 +1,150 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  /* font-synthesis: none; */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.Adiv{
+  height: 40%;
+  width: 300px;
+}
+
+.Adiv>form{
+  background-color: rgb(186, 227, 240);
+  color: rgb(24, 47, 53);
+  border: 5px solid rgb(24, 47, 53);
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px inset;
+  margin: 10px;
+}
+
+.Adiv>form input{
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  color: rgb(186, 227, 240);
+  margin: 10px;
+  position: relative;
+  right: -10px;
+}
+
+.Adiv button{
+  color: rgb(186, 227, 240);
+  background-color: rgb(24, 47, 53);
+}
+
+.Appdiv{
+  background-color: white;
+  display: flex;
+  justify-content: space-evenly;
+  height: 80vh;
+  width: 50vw;
+  border-radius: 20px;
+  border: 5px solid rgb(24, 47, 53);
+}
+
+.Bdiv{
+  background-image: linear-gradient(to bottom, #535bf2, #4347c9, #3234a2, #21227c, #0f1259);
+  width: 50%;
+  border-radius: 15px;
+  letter-spacing: 2px;
+}
+
+.Bdiv #result{
+  margin: 30px;
+  margin-top: 80px;
+  margin-bottom: 80px;
+  border: none;
+  height: 30%;
+  width: 50%;
+  margin-left: 25%;
+  padding-top: 30px;
+  border-radius: 100%;
+  background-image: linear-gradient(to bottom, #0f1259, #21227c, #3234a2, #4347c9, #535bf2);
+}
+
+.Cdiv{
+  background-color: inherit;
+  width: 50%;
+  border-radius: 15px;
+  color: #0f1259;
+}
+.Cdiv div{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 10%;
+}
+.Cdiv h5{
+  margin-left: 20%;
+}
+.Cdiv span{
+  left: 67%;
+  position: absolute;
+}
+.Cdiv button{
+  margin-top: 50px;
+}
